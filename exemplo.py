@@ -7,5 +7,6 @@ print("A idade é: " + str(idade))
 
 
 data_de_nascimento = 1979
+label = "Data de nascimento"
 
-print("A data de nascimento é: " + str(data_de_nascimento))
+print("A " + label + " é: " + str(data_de_nascimento))
